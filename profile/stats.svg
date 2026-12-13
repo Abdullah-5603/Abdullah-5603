@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="450" height="360" viewBox="0 0 450 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="330" viewBox="0 0 450 330">
 <style>.t{font:600 18px 'Segoe UI',Ubuntu,Sans-Serif;fill:#0891b2}.l{font:600 14px 'Segoe UI',Ubuntu,Sans-Serif;fill:#fff}.v{font:700 14px 'Segoe UI',Ubuntu,Sans-Serif;fill:#fff}</style>
-<rect width="450" height="360" rx="4.5" fill="#1c1917"/>
+<rect width="450" height="330" rx="4.5" fill="#1c1917"/>
 <text x="25" y="35" class="t">MD Abu Abdullah's GitHub Stats</text>
 <text x="25" y="80" class="l">Total Stars Earned:</text><text x="270" y="80" class="v">4</text>
-<text x="25" y="110" class="l">Total Commits (all time):</text><text x="270" y="110" class="v">7,942</text>
+<text x="25" y="110" class="l">Total Commits (all time):</text><text x="270" y="110" class="v">7,186</text>
 <text x="25" y="140" class="l">Total PRs:</text><text x="270" y="140" class="v">679</text>
 <text x="25" y="170" class="l">Total Issues:</text><text x="270" y="170" class="v">69</text>
 <text x="25" y="200" class="l">PRs Merged:</text><text x="270" y="200" class="v">487</text>
-<text x="25" y="230" class="l">Code Reviews:</text><text x="270" y="230" class="v">1</text>
-<text x="25" y="260" class="l">Contributed to (repos):</text><text x="270" y="260" class="v">73</text>
-<text x="25" y="290" class="l">Total Repositories:</text><text x="270" y="290" class="v">158</text>
-<text x="25" y="320" class="l">Followers:</text><text x="270" y="320" class="v">2</text>
-<text x="25" y="350" class="l">On GitHub since:</text><text x="270" y="350" class="v">2022</text>
+<text x="25" y="230" class="l">Contributed to (repos):</text><text x="270" y="230" class="v">73</text>
+<text x="25" y="260" class="l">Total Repositories:</text><text x="270" y="260" class="v">158</text>
+<text x="25" y="290" class="l">Followers:</text><text x="270" y="290" class="v">2</text>
+<text x="25" y="320" class="l">On GitHub since:</text><text x="270" y="320" class="v">2022</text>
 </svg>
