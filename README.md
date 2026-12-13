@@ -211,7 +211,7 @@ Currently, I am improving my skills in React Native, NestJS, Linux, Bash scripti
 
 <p align="left">
   <a href="https://github.com/Abdullah-5603">
-    <img src="https://github-readme-stats.vercel.app/api?username=Abdullah-5603&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Abu Abdullah's GitHub stats" />
+    <img src="profile/stats.svg" alt="Abu Abdullah's GitHub stats" />
   </a>
 </p>
 
