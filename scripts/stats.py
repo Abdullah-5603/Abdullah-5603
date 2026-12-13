@@ -23,9 +23,7 @@ rows = [
     ("Total Issues", u["issues"]["totalCount"]),
     ("PRs Merged", u["merged"]["totalCount"]),
     ("Contributed to (repos)", u["repositoriesContributedTo"]["totalCount"]),
-    ("Total Repositories", u["repositories"]["totalCount"]),
     ("Followers", u["followers"]["totalCount"]),
-    ("On GitHub since", u["createdAt"][:4]),
 ]
 body = ""
 for i, (k, v) in enumerate(rows):
